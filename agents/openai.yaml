@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pesquisa e direção de design"
+  short_description: "Planeje e crie sites com pesquisa visual, animação e 3D"
+  default_prompt: "Use $pesquisa-design para pesquisar referências, planejar, desenvolver e validar um novo site criativo com animação e 3D."
