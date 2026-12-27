@@ -1,6 +1,6 @@
 # Pesquisa e direção de design
 
-A skill `$pesquisa-design` pesquisa referências a cada briefing, apresenta um plano na conversa e desenvolve o site em uma pasta própria. A publicação do site exige um pedido explícito.
+A skill `$pesquisa-design` pesquisa referências a cada briefing, descobre e combina skills especializadas conforme cada tarefa, apresenta um plano na conversa e desenvolve o site em uma pasta própria. A publicação do site exige um pedido explícito.
 
 ## Instalar no Codex local pelo PowerShell
 
@@ -16,7 +16,7 @@ Abra uma nova sessão do Codex. Para atualizar uma instalação feita por esse c
 
 > $pesquisa-design Crie um site novo para uma marca de luminárias artesanais. Quero que o visitante gire a peça em 3D, ajuste a luz e solicite um orçamento. Priorize celulares intermediários.
 
-O plano relaciona cada referência a uma decisão visual. A implementação inclui movimento, alternativa leve para o 3D e verificação de navegação e desempenho. A pesquisa depende de acesso à web. Inspeção visual e medições dependem das ferramentas disponíveis na sessão.
+O plano relaciona cada referência a uma decisão visual e identifica as skills selecionadas, como GSAP, LottieFiles Motion Design ou img2threejs, com fonte, finalidade, justificativa e disponibilidade. A seleção é dinâmica, incluindo novas skills conforme o projeto. Instalações e integrações respeitam as permissões do ambiente. A implementação inclui movimento, alternativa leve para o 3D e verificação de navegação e desempenho. A pesquisa depende de acesso à web. Inspeção visual e medições dependem das ferramentas disponíveis na sessão.
 
 ## Parar no plano
 
